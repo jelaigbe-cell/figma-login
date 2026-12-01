@@ -1,6 +1,6 @@
 export default function LeftPanel() {
   return (
-    <aside className="relative flex flex-col justify-between bg-[#463599] text-white px-9 pt-10 pb-9 sm:px-14 sm:pt-12 sm:pb-10 overflow-hidden select-none">
+    <aside className="relative flex flex-col justify-between bg-[#463599] text-white px-4 pt-6 pb-5 sm:px-14 sm:pt-12 sm:pb-10 overflow-hidden select-none">
       <svg
         className="pointer-events-none absolute inset-0 h-full w-full opacity-60 mix-blend-overlay"
         xmlns="http://www.w3.org/2000/svg"
@@ -67,8 +67,7 @@ export default function LeftPanel() {
 
       <div className="relative z-10">
         <svg
-          width="54"
-          height="42"
+          className="w-9 h-7 sm:w-[54px] sm:h-[42px]"
           viewBox="0 0 54 42"
           fill="none"
           xmlns="http://www.w3.org/2000/svg"
@@ -81,8 +80,8 @@ export default function LeftPanel() {
         </svg>
       </div>
 
-      <div className="relative z-10 mt-14 mb-auto">
-        <h1 className="text-[38px] sm:text-[46px] font-bold leading-[1.14] tracking-[-0.02em] text-white">
+      <div className="relative z-10 mt-8 sm:mt-14 mb-auto">
+        <h1 className="text-[20px] sm:text-[46px] font-bold leading-[1.14] tracking-[-0.02em] text-white break-words">
           Lorem ipsum dolor
           <br />
           sit amet,
@@ -91,7 +90,7 @@ export default function LeftPanel() {
         </h1>
       </div>
 
-      <p className="relative z-10 mt-24 text-[12px] sm:text-[13px] leading-[1.55] text-white/60 max-w-[430px]">
+      <p className="relative z-10 mt-10 sm:mt-24 text-[10px] sm:text-[13px] leading-[1.55] text-white/60 max-w-[430px]">
         Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam
         nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat
         volutpat. Ut wisi enim ad minim veniam, quis nostrud exerci tation

@@ -1,21 +1,21 @@
 export default function LoginCard() {
   return (
     <div className="w-full max-w-[440px] flex flex-col items-center">
-      <div className="w-full bg-white rounded-xl border border-slate-100/90 shadow-[0_10px_35px_rgba(15,23,42,0.03)] px-7 py-9 sm:px-10 sm:py-11">
-        <div className="text-center mb-7">
-          <h2 className="text-[22px] font-semibold text-slate-900 tracking-[-0.01em]">
+      <div className="w-full bg-white rounded-xl border border-slate-100/90 shadow-[0_10px_35px_rgba(15,23,42,0.03)] px-3.5 py-6 sm:px-10 sm:py-11">
+        <div className="text-center mb-5 sm:mb-7">
+          <h2 className="text-[18px] sm:text-[22px] font-semibold text-slate-900 tracking-[-0.01em]">
             Log In
           </h2>
-          <p className="mt-1.5 text-[11.5px] text-slate-400">
+          <p className="mt-1 sm:mt-1.5 text-[10px] sm:text-[11.5px] text-slate-400">
             Enter your credentials to access your account
           </p>
         </div>
 
-        <div className="space-y-4">
+        <div className="space-y-3 sm:space-y-4">
           <div>
             <label
               htmlFor="email"
-              className="block text-[11.5px] font-medium text-slate-700 mb-1.5"
+              className="block text-[10.5px] sm:text-[11.5px] font-medium text-slate-700 mb-1 sm:mb-1.5"
             >
               Email Address
             </label>
@@ -23,14 +23,14 @@ export default function LoginCard() {
               id="email"
               type="email"
               placeholder="Enter email address"
-              className="w-full h-[42px] rounded-[6px] border border-[#4c3ba6] bg-white px-3.5 text-[12.5px] text-slate-800 placeholder:text-slate-300 focus:outline-none"
+              className="w-full h-[38px] sm:h-[42px] rounded-[6px] border border-[#4c3ba6] bg-white px-2.5 sm:px-3.5 text-[11px] sm:text-[12.5px] text-slate-800 placeholder:text-slate-300 focus:outline-none"
             />
           </div>
 
           <div>
             <label
               htmlFor="password"
-              className="block text-[11.5px] font-medium text-slate-700 mb-1.5"
+              className="block text-[10.5px] sm:text-[11.5px] font-medium text-slate-700 mb-1 sm:mb-1.5"
             >
               Password
             </label>
@@ -39,12 +39,12 @@ export default function LoginCard() {
                 id="password"
                 type="password"
                 placeholder="Enter password"
-                className="w-full h-[42px] rounded-[6px] border border-slate-200/80 bg-[#f9f9fc] px-3.5 pr-10 text-[12.5px] text-slate-800 placeholder:text-slate-300 focus:bg-white focus:border-[#4c3ba6] focus:outline-none"
+                className="w-full h-[38px] sm:h-[42px] rounded-[6px] border border-slate-200/80 bg-[#f9f9fc] px-2.5 pr-8 sm:px-3.5 sm:pr-10 text-[11px] sm:text-[12.5px] text-slate-800 placeholder:text-slate-300 focus:bg-white focus:border-[#4c3ba6] focus:outline-none"
               />
-              <span className="pointer-events-none absolute inset-y-0 right-0 flex items-center pr-3 text-slate-400">
+              <span className="pointer-events-none absolute inset-y-0 right-0 flex items-center pr-2 sm:pr-3 text-slate-400">
                 <svg
-                  width="15"
-                  height="15"
+                  width="14"
+                  height="14"
                   viewBox="0 0 24 24"
                   fill="none"
                   stroke="currentColor"
@@ -59,10 +59,10 @@ export default function LoginCard() {
                 </svg>
               </span>
             </div>
-            <div className="mt-2 text-right">
+            <div className="mt-1.5 sm:mt-2 text-right">
               <a
                 href="#forgot-password"
-                className="text-[11px] font-medium text-[#4c3ba6] hover:underline"
+                className="text-[10px] sm:text-[11px] font-medium text-[#4c3ba6] hover:underline"
               >
                 Forgot Password?
               </a>
@@ -71,14 +71,14 @@ export default function LoginCard() {
 
           <button
             type="button"
-            className="mt-1 w-full h-[42px] rounded-[6px] bg-[#4c3ba6] hover:bg-[#3f308c] text-white text-[12.5px] font-medium transition"
+            className="mt-1 w-full h-[38px] sm:h-[42px] rounded-[6px] bg-[#4c3ba6] hover:bg-[#3f308c] text-white text-[11px] sm:text-[12.5px] font-medium transition"
           >
             Login
           </button>
         </div>
       </div>
 
-      <div className="mt-6 rounded-full bg-white border border-slate-100/90 shadow-[0_4px_16px_rgba(15,23,42,0.025)] px-7 py-3 text-[11.5px] text-slate-400">
+      <div className="mt-4 sm:mt-6 rounded-full bg-white border border-slate-100/90 shadow-[0_4px_16px_rgba(15,23,42,0.025)] px-4 py-2 sm:px-7 sm:py-3 text-[10px] sm:text-[11.5px] text-slate-400 text-center">
         Don&apos;t have an account?{" "}
         <a
           href="#signup"
